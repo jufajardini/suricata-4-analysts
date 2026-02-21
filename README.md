@@ -1,20 +1,19 @@
-# The Security Analyst’s Guide to Suricata
+# O Guia Suricata para Analistas de Segurança
 
-## Introduction
+## Introdução
 
-Stamus Networks is pleased to offer the first ‘open source’ Suricata-focused book, ``The Security Analyst’s Guide to Suricata``.
-Written by the founders of [Stamus Networks](https://www.stamus-networks.com/), Éric Leblond and Peter Manev, this project provides SOC analysts and threat
-hunters with information on entry points and in-depth coverage for the most important Suricata features.
+A Stamus Networks tem o prazer de apresentar o primeiro livro 'open source'
+focado no Suricata: ``O Guia Suricata para Analistas de Segurança``.
 
-The book is not to act as a replacement for the [Suricata manual](https://suricata.readthedocs.io/en/latest/), which is
-a valuable source of information and should be used as a reference tool by Suricata users. Instead, its unique ‘open source’
-format will grow and evolve over time with ongoing input from Éric and Peter as well as contributions and feedback from
-the Suricata community.
+Escrito por Éric Leblond e Peter Manev, fundadores da
+[Stamus Networks](https://www.stamus-networks.com/), este projeto traz informações de funcionalidades importantes do Suricata de aspectos iniciais a mais aprofundados, para analistas de *SOC* (ou em português Centro de Operações de Segurança) e *threat hunters*.
 
-## Contribution
+Esse livro não visa substituir a [documentação do Suricata](https://suricata.readthedocs.io/en/latest/), uma valiosa fonte de informação que deve ser uma ferramenta de referência para os usuários do Suricata.
+Em vez disso, seu formato "open source" único visa crescer e evoluir na medida
+em que Éric e Peter acrescentam mais informações, bem como através das contribuições e retornos da comunidade Suricata.
 
-We are listing the code/text for the book here, but you can also find the latest published
-version of the book at [Stamus Networks](https://www.stamus-networks.com/suricata-4-analysts?utm_source=SN-GitHub&utm_medium=web&utm_campaign=Suricata-4-Analysts). We welcome contributions to the book and you can
-propose updates and provide feedback on this Github. If you want to contribute a specific
-topic, please [check existing issues](https://github.com/StamusNetworks/suricata-4-analysts/issues) and, if needed, open one describing your addition so we can tell you if it is
-inline with the content we project on the book and has a chance to be accepted.
+## Contribuições
+
+Aqui listamos o código/texto de livro, mas você também pode encontrar a versão
+mais atual publicado em [Stamus Networks](https://www.stamus-networks.com/suricata-4-analysts?utm_source=SN-GitHub&utm_medium=web&utm_campaign=Suricata-4-Analysts).
+Contribuições ao livro são bem-vindas. Você pode sugerir atualizações e compartilhar opiniões no repositório do GitHub. Caso queira contribuir com algo em específico, por favor, [confira as issues existentes](https://github.com/StamusNetworks/suricata-4-analysts/issues) e, se necessário, abra uma nova descrevendo o que deseja acrescentar ao livro, para que possamos dizer se é algo que se alinha com os conteúdos que planejamos para o livro e a possibilidade de aceitarmos a sugestão.
