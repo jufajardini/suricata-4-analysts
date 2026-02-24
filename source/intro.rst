@@ -1,12 +1,16 @@
-Introduction to Suricata
-========================
+Introdução ao Suricata
+======================
 
 .. index:: Suricata
 
-An Open Source Network Threat Detection engine
-----------------------------------------------
+Um motor de Código Aberto para Detecção de Ameaças de Rede
+----------------------------------------------------------
 
-Suricata is an open source intrusion detection (IDS), intrusion prevention (IPS), and network security monitoring (NSM) system. It is developed and maintained by a vast community under the guidance of the Open Information Security Foundation (OISF). The project started in 2009, and had its first official release in 2010.
+O Suricata é um sistema de código aberto para deteção (IDS) e prevenção de
+invasões (IPS), bem como de monitoramento de segurança de redes (NSM).
+A ferramenta é desenvolvida e mantida por uma vasta comunidade sob a orientação
+da *Open Information Security Foundation (OISF)*. O projeto começou em 2009, e
+seu primeiro lançamento foi em 2010.
 
 The original goal of the Suricata IDS project was to develop an intrusion detection engine based on signatures, similar to its ancestor Snort but with different technological choices. The aim was to build a network IDS that would share the same detection language as Snort and have a strong focus on community. The early technology choices were to implement multi-threading, advanced HTTP support, and a port-independent protocol recognition.
 
